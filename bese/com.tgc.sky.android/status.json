@@ -6,12 +6,5 @@
   "last_checked": "2026-11-27T06:48:55+08:00",
   "huawei_download_url": "https://appdlc-dra.hispace.dbankcloud.com/dl/appdl/application/apk/21/216bdc56b259421294017d4f5fcd2b41/com.tgc.sky.android.huawei.2611260218.apk?maple=0&trackId=0&distOpEntity=HKS",
   "com.huawei.hwid_url": "https://appdlc-dra.hispace.dbankcloud.com/dl/appdl/application/apk/04/04c5ff995ec34967b645b94cb9d03eea/com.huawei.hwid.2611301207.apk?maple=0&trackId=0&distOpEntity=HWSW",
-  "com.netease.sky.huawei_url": "https://appdlc-dra.hispace.dbankcloud.com/dl/appdl/application/apk/e0/e0ffe444be8e46d2924ef36f06a79913/com.netease.sky.huawei.2611262048.apk?maple=0&trackId=0&distOpEntity=HWSW",
-  "com.netease.sky": {
-    "source_url": "https://adl.netease.com/d/g/sky/c/gw?type=android",
-    "apk_url": "https://ma75.gdl.netease.com/Sky-Gold-0.16.9-431979-obt_77172_netease_unisec_minify_bd6400586dafe3793642e27d358576b5.apk?key1=dc74c7c55e6d489b23f2d64c0684af5f&key2=6b164cc8",
-    "version": "0.16.9",
-    "version_code": "431979",
-    "key": "1743442606-d40c11457eb186346a85d54a9bb38e9f9490f4df80f97b78194192df6ac6ddbf"
-  }
+  "com.netease.sky.huawei_url": "https://appdlc-dra.hispace.dbankcloud.com/dl/appdl/application/apk/e0/e0ffe444be8e46d2924ef36f06a79913/com.netease.sky.huawei.2611262048.apk?maple=0&trackId=0&distOpEntity=HWSW"
 }
